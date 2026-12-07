@@ -19,7 +19,7 @@ trykatchup@github:~$ ./welcome.sh
 <img src="https://github.com/TryKatChup/TryKatChup/blob/main/cropped.jpg" alt="Unfortunately I didn't find the author of the pic, feel to open a pull request if found" width="300" />
 <br>
 <p align="center">
-<img alt="#3d2c2f" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/3d2c2f.png" width="25" height="20" /><img alt="#000000" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/000000.png" width="25" height="20" /><img alt="#c0a994" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/c0a994.png" width="25" height="20" /><img alt="#7f5860" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/7f5860.png" width="25" height="20" /><img alt="#b97a85" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/b97a85.png" width="25" height="20" />
+<img alt="#b5b9bf" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/b5b9bf.png" width="25" height="20" /><img alt="#f6f3de" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/f6f3de.png" width="25" height="20" /><img alt="#e37c6e" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/e37c6e.png" width="25" height="20" /><img alt="#d4d6d3" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/d4d6d3.png" width="25" height="20" /><img alt="#e48478" src="https://raw.githubusercontent.com/TryKatChup/TryKatChup/main/img/e48478.png" width="25" height="20" />
 </p>
 </td>
 <td width="65%" valign="middle">
